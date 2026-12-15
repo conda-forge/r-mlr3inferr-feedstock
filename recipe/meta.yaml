@@ -3,7 +3,7 @@
 
 package:
   name: r-mlr3inferr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8e54b0354bf774a03222f1900832b3c29aa2e93429b00f392ddfd87d1374d99c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
